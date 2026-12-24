@@ -1,0 +1,10 @@
+# Replace the URL and model ID with values supplied by your provider.
+model = "YOUR_MODEL_ID"
+model_provider = "custom"
+
+[model_providers.custom]
+name = "Custom provider"
+base_url = "https://api.example.com/v1"
+env_key = "CODEX_PROVIDER_API_KEY"
+wire_api = "responses"
+requires_openai_auth = false
