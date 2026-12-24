@@ -5,6 +5,18 @@ Panduan konfigurasi endpoint AI kustom untuk OpenAI Codex menggunakan `config.to
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Codex](https://img.shields.io/badge/OpenAI-Codex-412991)](https://developers.openai.com/codex/)
 
+## Arsitektur konfigurasi
+
+Konfigurasi pengguna memilih provider dan memasok key melalui environment.
+
+```mermaid
+flowchart LR
+  C[Codex client] --> T[User config.toml]
+  T --> P[Custom provider]
+  E[Environment API key] --> P
+  P --> R[Responses API endpoint]
+```
+
 ## Isi panduan
 
 - [Persyaratan](#persyaratan)
